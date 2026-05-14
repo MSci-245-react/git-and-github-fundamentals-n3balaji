@@ -24,5 +24,5 @@ undefined
 4. replace: `s.replace(a,b)`
 5. includes: `s.includes(sub)`
 6. split: `s.split(sep)`
-7. toUpperCase: ` s.toUpperCase()`
+7. toUpperCase: `s.toUpperCase()`
 8. startsWith: ` s.startsWith(sub)`
