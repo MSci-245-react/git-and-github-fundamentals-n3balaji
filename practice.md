@@ -18,11 +18,11 @@ undefined
 ```
 # Bullet List + Inline Code:
 - This is a bullet list that represents the common string methods used within JavaScript:
-1. indexOf: ```javascript s.indexOf(sub) ```
-2. slice: ```javascript s.slice(start, end) ```
-3. trim: ```javascript s.trim()```
-4. replace: ```javascript s.replace(a,b)```
-5. includes: ```javascript s.includes(sub)```
-6. split: ```javascript s.split(sep)```
-7. toUpperCase: ```javascript s.toUpperCase()```
-8. startsWith: ```javascript s.startsWith(sub)```
+1. indexOf: `s.indexOf(sub)`
+2. slice: ` s.slice(start, end) `
+3. trim: ` s.trim()`
+4. replace: `s.replace(a,b)`
+5. includes: `s.includes(sub)`
+6. split: `s.split(sep)`
+7. toUpperCase: ` s.toUpperCase()`
+8. startsWith: ` s.startsWith(sub)`
