@@ -22,7 +22,7 @@ undefined
 2. slice: ```javascript s.slice(start, end) ```
 3. trim: ```javascript s.trim()```
 4. replace: ```javascript s.replace(a,b)```
-5. includes: ```javascript s.includes(sub)
+5. includes: ```javascript s.includes(sub)```
 6. split: ```javascript s.split(sep)```
 7. toUpperCase: ```javascript s.toUpperCase()```
 8. startsWith: ```javascript s.startsWith(sub)```
